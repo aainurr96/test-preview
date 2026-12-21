@@ -4,15 +4,23 @@
   <meta charset="utf-8">
   <title>Judul Pratinjau Kamu</title>
   <meta property="og:type" content="article">
+  <meta property="og:url" content="https://aainurr96.github.io/test-preview/">
   <meta property="og:title" content="Judul Pratinjau Kamu">
   <meta property="og:description" content="Deskripsi singkat yang muncul di bawah judul.">
-  <meta property="og:image" content="https://aainurr96.github.io/test-preview/lv_multi_1797819022243_...jpg">
-  
+  <meta property="og:image" content="https://aainurr96.github.io/test-preview/lv_multi_1797819022243_0.jpg">
 </head>
 <body>
-  <p>Sedang mengalihkan...</p>
+  <p>Sedang mengalihkan ke produk...</p>
+  <a id="link-shopee" href="https://s.shopee.co.id/8Ks19iWsUL/">Lanjut ke Shopee</a>
   <script>
-    window.location.replace("https://s.shopee.co.id/8Ks19iWsUL/");
+    const targetUrl = "https://s.shopee.co.id/8Ks19iWsUL/";
+    const ua = navigator.userAgent || "";
+    const isBot = /facebookexternalhit|facebot|meta-externalagent|twitterbot|whatsapp|telegrambot|discordbot|linkedinbot/i.test(ua);
+    if (!isBot) {
+      setTimeout(() => {
+        window.location.replace(targetUrl);
+      }, 300);
+    }
   </script>
 </body>
 </html>
